@@ -1,0 +1,33 @@
+.sidebar{
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  height: 100vh;
+  z-index: 100;
+  font-size: 20px;
+  font-weight: 800;
+  padding: 3.5vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5vh;
+  width: 35vh;
+}
+
+.active{
+  background: linear-gradient( to right, rgba(156,3,0, 0.5), rgba(255, 68, 0, 0.5));
+  border-radius: 10px;
+}
+
+.item{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2vh;
+  padding: 0.5vh 1vh;
+}
+
+.sidebarMenu{
+  display: flex;
+  gap: 2.5vh;
+  flex-direction: column;
+}

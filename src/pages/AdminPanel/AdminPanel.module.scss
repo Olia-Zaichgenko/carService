@@ -1,0 +1,13 @@
+.adminPanel {
+  background: url("src/assets/img/bgAdminPanel.svg");
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.mainContent{
+  flex: 1;
+  padding: 5.5vh 6vh;
+}

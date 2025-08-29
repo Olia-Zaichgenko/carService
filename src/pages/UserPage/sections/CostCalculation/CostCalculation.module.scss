@@ -1,0 +1,46 @@
+.sectionCalc{
+  background: url("../../../../assets/img/bgSectionCalcCost.svg");
+}
+
+.container{
+  width: 82vw;
+  height: 83vh;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 2vh;
+}
+
+p{
+  font-size: 24px;
+  color: #fff;
+}
+
+:root{
+  --black: linear-gradient(#000, #000);
+  --gradient: linear-gradient(to right, #EB3013, #FB806D, #FFCCC4, #FFFFFF, #EB3013);
+}
+
+input, select{
+  color: #fff;
+  padding: 1vh;
+  font-size: 18px;
+  font-family: 'Jura';
+  width: 22vw;
+  border: solid 1px transparent;
+  border-radius: 10px;
+  background: var(--black) padding-box, var(--gradient) border-box;
+  margin-top: 2vh;
+  box-shadow: 0 0 15px 5px rgba(235, 48, 19, 0.4);
+}
+
+button{
+  background: linear-gradient(#9C0300, #FF4400);
+  border: none;
+  border-radius: 10px;
+  padding: 1vh 3vw;
+  font-size: 18px;
+  font-family: 'Jura';
+  font-weight: 800;
+  margin-top: 3vh;
+}

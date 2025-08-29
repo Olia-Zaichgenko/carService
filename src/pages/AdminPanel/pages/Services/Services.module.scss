@@ -1,0 +1,82 @@
+h4{
+  font-family: 'Jura';
+  font-size: 36px;
+  color: #fff;
+}
+
+.services{
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+}
+
+.additionForm {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.servicesInf{
+  display: flex;
+  flex-direction: row;
+  gap: 5vh;
+}
+
+.inputColumn {
+  grid-column: span 1;
+  height: 5vh;
+}
+
+.fullWidthInput {
+  grid-column: span 3;
+  width: 50vw !important;
+  height: 10vh;
+}
+
+.photo{
+  background: rgba(235,48,19, 0.3);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 25vh;
+  width: 27vh;
+  border: 1px dashed #fff;
+  position: relative;
+}
+
+button{
+  color: #fff;
+  background: linear-gradient(to right, #9C0300, #FF4400);
+  padding: 1.5vh 2vh;
+  filter: drop-shadow(0 1px 20px rgba(235,48,19, 0.5));
+}
+
+table{
+  border-collapse: collapse;
+  width: 100%;
+  color: #fff;
+  font-family: 'Jura';
+  font-size: 20px;
+  thead{
+    background: rgba(235,48,19, 0.5);
+  }
+  button{
+    margin: 0;
+    padding: 1vh;
+  }
+}
+
+table th,
+table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #EB3013;
+}
+
+table th,
+table td {
+  border-right: none;
+  border-left: none;
+}
